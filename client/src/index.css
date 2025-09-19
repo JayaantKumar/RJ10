@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(44, 40%, 93%);
+  --foreground: hsl(184, 46%, 24%);
+  --muted: hsl(44, 30%, 88%);
+  --muted-foreground: hsl(184, 20%, 40%);
+  --popover: hsl(44, 40%, 93%);
+  --popover-foreground: hsl(184, 46%, 24%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(184, 46%, 24%);
+  --border: hsl(44, 20%, 85%);
+  --input: hsl(44, 20%, 85%);
+  --primary: hsl(184, 46%, 24%);
+  --primary-foreground: hsl(44, 40%, 93%);
+  --secondary: hsl(184, 30%, 35%);
+  --secondary-foreground: hsl(44, 40%, 93%);
+  --accent: hsl(184, 60%, 45%);
+  --accent-foreground: hsl(44, 40%, 93%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(60, 9.1%, 97.8%);
+  --ring: hsl(184, 46%, 24%);
+  --radius: 0.5rem;
+  --neutral: hsl(184, 46%, 18%);
+}
+
+.dark {
+  --background: hsl(184, 46%, 8%);
+  --foreground: hsl(44, 40%, 93%);
+  --muted: hsl(184, 30%, 15%);
+  --muted-foreground: hsl(44, 20%, 65%);
+  --popover: hsl(184, 46%, 8%);
+  --popover-foreground: hsl(44, 40%, 93%);
+  --card: hsl(184, 40%, 12%);
+  --card-foreground: hsl(44, 40%, 93%);
+  --border: hsl(184, 30%, 20%);
+  --input: hsl(184, 30%, 20%);
+  --primary: hsl(184, 46%, 24%);
+  --primary-foreground: hsl(44, 40%, 93%);
+  --secondary: hsl(184, 30%, 35%);
+  --secondary-foreground: hsl(44, 40%, 93%);
+  --accent: hsl(184, 60%, 45%);
+  --accent-foreground: hsl(44, 40%, 93%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(44, 40%, 93%);
+  --ring: hsl(184, 60%, 60%);
+  --radius: 0.5rem;
+  --neutral: hsl(184, 46%, 18%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply antialiased bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-primary-foreground hover:bg-secondary transition-colors font-medium px-6 py-3 rounded-lg;
+  }
+  
+  .btn-secondary {
+    @apply border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-colors font-medium px-6 py-3 rounded-lg;
+  }
+}
